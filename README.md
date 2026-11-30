@@ -4,7 +4,7 @@ An NLP and Machine Learning project that analyses text and classifies its sentim
 
 ## Live Demo
 
-**Streamlit Deployment:** [Paste your deployed application link here]
+**Streamlit Deployment:** https://ai-technology-sentiment-analysis-gzadcmzjej63djank8xm46.streamlit.app/
 
 ## Project Overview
 
